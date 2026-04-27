@@ -1,6 +1,6 @@
 # Azure Core Packages
 azure-identity>=1.17.0
-azure-core>=1.30.0
+azure-core>=1.39.0
 
 # Azure AI Services
 azure-ai-projects>=1.0.0b5
