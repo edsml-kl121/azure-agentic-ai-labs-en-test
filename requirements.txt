@@ -30,7 +30,7 @@ opentelemetry-sdk>=1.20.0
 opentelemetry-instrumentation-fastapi>=0.45b0
 
 # Agent Framework & MCP
-agent-framework>=1.0.0b251016
+agent-framework>=1.2.0
 agent-framework-devui>=1.0.0b251007  # Dev UI for workflow visualization (Lab 6)
 mcp>=1.1.0
 
