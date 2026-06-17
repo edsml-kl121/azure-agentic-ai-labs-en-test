@@ -9,7 +9,7 @@ azure-ai-inference>=1.0.0b6
 azure-search-documents>=11.4.0
 
 # OpenAI
-openai>=1.51.0
+openai>=2.32.0
 
 # Web Framework
 fastapi>=0.110.0
